@@ -1,5 +1,3 @@
-// TEMPORARY: Expanded replaced by Container to see the overflow error (Q3).
-// DO NOT SUBMIT. Put the real main.dart back afterwards.
 // Lab L2 · result cards that fit portrait and landscape.
 import 'package:flutter/material.dart';
 
@@ -79,7 +77,7 @@ class ResultCard extends StatelessWidget {
           children: [
             CircleAvatar(child: Text(student.grade)),
             const SizedBox(width: 16),
-            Container(
+            Expanded(
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 crossAxisAlignment: CrossAxisAlignment.start,
